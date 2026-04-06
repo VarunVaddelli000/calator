@@ -23,8 +23,12 @@ elif [ "$op" = "*" ]; then
     echo "Result: $result"
 
 elif [ "$op" = "/" ]; then
-    result=$((num1 / num2))
-    echo "Result: $result"
+    if [ "$num2" -eq 0 ]; then
+        echo "Error: Cannot divide by zero"
+    else
+        result=$((num1 / num2))
+        echo "Result: $result"
+    fi
 
 else
     echo "Invalid operation"
