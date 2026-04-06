@@ -1,6 +1,7 @@
 #!/bin/bash
 
 echo "Simple Calculator"
+echo "Calculator_v2"
 echo "Enter first number:"
 read num1
 
